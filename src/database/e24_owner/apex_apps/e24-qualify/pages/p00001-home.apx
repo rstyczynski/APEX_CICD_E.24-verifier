@@ -113,7 +113,7 @@ page 1 (
         name: Submit country greeting
         type: executeCode
         source {
-            plsqlCode: begin null; end;
+            plsqlCode: begin secure_greetings.submit_request(:P1_REQUEST_KEY,:P1_COUNTRY,:P1_TEXT); null; end;
         }
         execution {
             sequence: 10
