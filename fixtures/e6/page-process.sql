@@ -2,6 +2,7 @@ create or replace package test_apx_process as
  --%suite(Deployed APEXlang process)
  --%suitepath(e6.requests)
  --%rollback(manual)
+
  --%beforeeach
  procedure setup;
  --%aftereach
