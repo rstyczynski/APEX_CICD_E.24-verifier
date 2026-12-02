@@ -58,9 +58,11 @@ jobs:
     steps:
     - name: Bind transient private paths
       run: |
-        echo "E24_PRIVATE_FILE=$RUNNER_TEMP/e24-private.json" >> "$GITHUB_ENV"
-        echo "E24_CAPTURE=$RUNNER_TEMP/capture" >> "$GITHUB_ENV"
-        echo "APXTEST_PREPARED_JSON=$RUNNER_TEMP/prepared.json" >> "$GITHUB_ENV"
+        {
+          echo "E24_PRIVATE_FILE=$RUNNER_TEMP/e24-private.json"
+          echo "E24_CAPTURE=$RUNNER_TEMP/capture"
+          echo "APXTEST_PREPARED_JSON=$RUNNER_TEMP/prepared.json"
+        } >> "$GITHUB_ENV"
     - name: Checkout approved controller
       uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       with:
